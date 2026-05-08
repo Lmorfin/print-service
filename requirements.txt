@@ -1,0 +1,15 @@
+Flask==3.0.0
+Flask-Cors==4.0.0
+Werkzeug==3.1.5
+Jinja2==3.1.6
+itsdangerous==2.2.0
+click==8.3.1
+blinker==1.9.0
+MarkupSafe==3.0.3
+pywin32==306
+requests==2.32.5
+urllib3==2.6.3
+charset-normalizer==3.4.4
+idna==3.11
+certifi==2026.1.4
+wmi==1.5.1
